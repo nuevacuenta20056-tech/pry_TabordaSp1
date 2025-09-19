@@ -30,10 +30,10 @@
         {
             lblNombre = new Label();
             lblContraseña = new Label();
-            label3 = new Label();
+            lblModulo = new Label();
             btnAceptar = new Button();
-            textBox1 = new TextBox();
-            textBox2 = new TextBox();
+            txtNombre = new TextBox();
+            txtContraseña = new TextBox();
             btnCancelar = new Button();
             listBox1 = new ListBox();
             SuspendLayout();
@@ -59,15 +59,15 @@
             lblContraseña.Text = "Contraseña ";
             lblContraseña.Click += label2_Click;
             // 
-            // label3
+            // lblModulo
             // 
-            label3.AutoSize = true;
-            label3.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            label3.Location = new Point(64, 211);
-            label3.Name = "label3";
-            label3.Size = new Size(61, 20);
-            label3.TabIndex = 2;
-            label3.Text = "Modulo";
+            lblModulo.AutoSize = true;
+            lblModulo.Font = new Font("Segoe UI", 11.25F, FontStyle.Regular, GraphicsUnit.Point, 0);
+            lblModulo.Location = new Point(64, 211);
+            lblModulo.Name = "lblModulo";
+            lblModulo.Size = new Size(61, 20);
+            lblModulo.TabIndex = 2;
+            lblModulo.Text = "Modulo";
             // 
             // btnAceptar
             // 
@@ -77,23 +77,24 @@
             btnAceptar.TabIndex = 3;
             btnAceptar.Text = "Aceptar";
             btnAceptar.UseVisualStyleBackColor = true;
+            btnAceptar.Click += btnAceptar_Click;
             // 
-            // textBox1
+            // txtNombre
             // 
-            textBox1.BackColor = SystemColors.ControlLightLight;
-            textBox1.ForeColor = SystemColors.MenuHighlight;
-            textBox1.Location = new Point(156, 86);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(119, 23);
-            textBox1.TabIndex = 4;
+            txtNombre.BackColor = SystemColors.ControlLightLight;
+            txtNombre.ForeColor = SystemColors.MenuHighlight;
+            txtNombre.Location = new Point(156, 86);
+            txtNombre.Name = "txtNombre";
+            txtNombre.Size = new Size(119, 23);
+            txtNombre.TabIndex = 4;
             // 
-            // textBox2
+            // txtContraseña
             // 
-            textBox2.ForeColor = SystemColors.MenuHighlight;
-            textBox2.Location = new Point(156, 138);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(119, 23);
-            textBox2.TabIndex = 5;
+            txtContraseña.ForeColor = SystemColors.MenuHighlight;
+            txtContraseña.Location = new Point(156, 138);
+            txtContraseña.Name = "txtContraseña";
+            txtContraseña.Size = new Size(119, 23);
+            txtContraseña.TabIndex = 5;
             // 
             // btnCancelar
             // 
@@ -121,14 +122,15 @@
             ClientSize = new Size(536, 279);
             Controls.Add(listBox1);
             Controls.Add(btnCancelar);
-            Controls.Add(textBox2);
-            Controls.Add(textBox1);
+            Controls.Add(txtContraseña);
+            Controls.Add(txtNombre);
             Controls.Add(btnAceptar);
-            Controls.Add(label3);
+            Controls.Add(lblModulo);
             Controls.Add(lblContraseña);
             Controls.Add(lblNombre);
             Name = "Form1";
-            Text = "FrmRegistro";
+            Text = "FrmIngreso";
+            Load += Form1_Load;
             ResumeLayout(false);
             PerformLayout();
         }
@@ -137,10 +139,10 @@
 
         private Label lblNombre;
         private Label lblContraseña;
-        private Label label3;
+        private Label lblModulo;
         private Button btnAceptar;
-        private TextBox textBox1;
-        private TextBox textBox2;
+        private TextBox txtNombre;
+        private TextBox txtContraseña;
         private Button btnCancelar;
         private ListBox listBox1;
     }
